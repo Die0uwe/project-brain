@@ -1,10 +1,10 @@
 ---
 id: wow-forever-addons
 type: addon
-bijgewerkt: 2026-11-15
-bron_repo: lokaal (eigen git, nog niet op GitHub)
+bijgewerkt: 2026-12-22
+bron_repo: Die0uwe/foreverAddons
 ---
-# WoW Forever-addons: DieOuweUI en NodeHound
+# WoW Forever-addons: DieOuweUI, NodeHound en DieOuweDB
 
 ## Wat is WoW Forever
 De Forever-client van Blizzard: de Retail-client (1.60.1, interface 16001, product `wowf`) met **vanilla-inhoud** en nieuwe zones
@@ -12,10 +12,11 @@ De Forever-client van Blizzard: de Retail-client (1.60.1, interface 16001, produ
 Alleen vanilla-inhoud: Retail-zaken als Mythic+, keystones en Great Vault horen niet in deze addons. Client-API ≠ spelinhoud.
 
 ## Addons op CurseForge (auteur DieOuwe)
-| Addon | Spel | CurseForge | Stand 15-11-2026 |
+| Addon | Spel | CurseForge | Stand 22-12-2026 |
 |---|---|---|---|
-| DieOuweUI | WoW Forever | `dieouweui` (project 1792573) | 2.23.0 op CurseForge; 2.24.1 klaar |
-| NodeHound | WoW Forever | `nodehound` | 0.7.0 live (15-11-2026) |
+| DieOuweUI | WoW Forever | `dieouweui` (project 1792573) | 2.39.0 live; 2.39.1 en 2.40.0 klaar, niet geüpload |
+| NodeHound | WoW Forever | `nodehound` (project 1805088) | 0.16.0 live; 0.16.1 klaar, niet geüpload |
+| DieOuweDB | WoW Forever | `dieouwedb` (project 1873513) | 2026.12.19 geüpload |
 | The 3D Avatar & Bar (SlayerBar) | Retail 12.0.1 | `slayer-bar-avatar` (project 1445157) | 12.0.1 (januari 2026) |
 
 ## DieOuweUI
@@ -45,3 +46,15 @@ volgende-knop, minimapknop, export/import (NH2, alleen samenvoegen). Talen en, r
   (`nether.wowhead.com/classic/tooltip/item/<id>`), Forever-eigen items (ID ≥ 240000, ±4.900) krijgen een eigen kaartje.
 - Plugin **twitchbrug**: in de Twitch-chat van DieOuwe `!dieouweui`, `!nodehound` (CurseForge-links), `!release`, `!drop`, `!item`.
   Twitch heeft geen openbare API voor lopende drops (alleen entitlements voor de uitgever): de drop wordt met de hand ingesteld.
+
+## Samenhang (vanaf 2.31.0)
+- DieOuweUI heeft **NodeHound** en **DieOuweDB** nodig. Questie en TomTom zijn niet nodig.
+- NodeHound leert plekken in het spel, spelers sturen ze in op dieouwe.nl, na goedkeuring gaan ze naar de webkaart en naar DieOuweDB.
+- Webpagina's op dieouwe.nl: kaart (`/nodehound`), `/levelgids/`, `/kampvuur/`, `/rares/`, `/chatbot/`.
+- Zie `docs/knowledge/wow-forever-client.md` voor wat de client wel en niet toelaat.
+
+## Nieuw sinds november
+- Levelgids, Rares-venster met jachtvenster en 3D-model, kampbalk en kampgids, groepsvoortgang bij quests, vertrekbord en routeplanner, PvP-hulp.
+- 2.39.1: ornamenten liggen niet meer over sluitknoppen, losse pet-XP-balk voor hunters.
+- 2.40.0: eigen speler- en doelwitframe (standaard uit) in drie stijlen: Paneel, Ring, Slank. Nog niet in het spel getest.
+- Talen: nl, en, de, fr, es, hu, ro.

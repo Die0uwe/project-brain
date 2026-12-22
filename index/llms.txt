@@ -36,4 +36,4 @@
 - [docs/tokens-and-keys/](docs/tokens-and-keys/): HOE je tokens aanmaakt, nooit waarden
 - [docs/skills/skill-register.md](docs/skills/skill-register.md): wie beheert wat
 
-Totaal: 18 projecten, 295 chunks.
+Totaal: 18 projecten, 303 chunks.

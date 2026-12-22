@@ -1,5 +1,24 @@
 # Sessie History — DieOuwe Ecosysteem
-> Beslissingen, lessen en project state per sessie · Laatste update: 2026-10-13
+> Beslissingen, lessen en project state per sessie · Laatste update: 2026-12-22
+
+---
+
+## 2026-12-22 — DieOuweUI 2.39.1 en 2.40.0 (rare-vensters, pet-XP-balk, eigen frames)
+
+### Gedaan
+- Rare-vensters: groot venster, doorzichtig venstertje en jachtvenster met 3D-model.
+- Alle vensters nagelopen: sluitknop en grootteknoppen naast het ornament in plaats van erachter.
+- Losse pet-XP-balk; maat van balken en frames met het muiswiel in F7.
+- Eigen speler- en doelwitframe in drie stijlen, standaard uit. Alles nog in het spel te testen.
+
+### Beslissingen
+- Stijl Paneel is de standaard, Ring en Slank zijn keuzes in de instellingen.
+- Een Blizzard-frame verdwijnt pas als het eigen frame aan staat. Volgorde: speler en doelwit, dan focus, pet en doelwit-van-doelwit, dan castbalken.
+
+### Lessen
+- Controleer eerst wat er aan een Blizzard-frame hangt voordat je het verbergt.
+- Een test die rechthoeken uitrekent vindt overlap die je in de code niet ziet.
+- Uitleg in de instellingen veroudert: de chat verplaats je in Forever via Edit Mode, niet via de chattab.
 
 ---
 
