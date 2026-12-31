@@ -103,15 +103,15 @@ projects:
     type: "site"
     name: "slayeralliance.com"
     url: "https://slayeralliance.com"
-    status: "onbekend"
+    status: "wordt-vervangen"
     stack: "WordPress"
-    description: "Website van de Slayer Alliance community."
+    description: "Website van de Slayer Alliance community. WordPress vervalt; er komt een eigen PHP-site met de Blizzard-API voor WoW Forever."
     version: "onbekend"
     depends_on: ["slayer-suite"]
     deploys_to: []
     documents: []
-    docs: ["projects/slayeralliance-com.md"]
-    last_checked: "2026-10-03"
+    docs: ["projects/slayeralliance-com.md", "docs/api/blizzard-forever-web-api.md"]
+    last_checked: "2026-12-31"
     owner_skill: "wp-sa-suite"
     verified: "deels"
 
@@ -119,17 +119,17 @@ projects:
     type: "site"
     name: "dieouwe.nl"
     url: "https://www.dieouwe.nl"
-    status: "onbekend"
-    stack: "onbekend"
-    description: "Persoonlijke site van Ouwe; verder niets geverifieerd."
-    version: "onbekend"
+    status: "actief"
+    stack: "PHP 8.x, MariaDB, zonder framework"
+    description: "Persoonlijke site van Ouwe met de WoW Forever-pagina's: kaart, NPC's, rares, levelgids en veilinghuis."
+    version: "1.23.0 (live 2026-12-31)"
     depends_on: []
     deploys_to: []
     documents: []
-    docs: ["projects/dieouwe-nl.md"]
-    last_checked: "2026-10-03"
+    docs: ["projects/dieouwe-nl.md", "docs/api/blizzard-forever-web-api.md"]
+    last_checked: "2026-12-31"
     owner_skill: "onbekend"
-    verified: "nee"
+    verified: "ja"
 
   - id: "delvetracker"
     type: "addon"

@@ -3,6 +3,18 @@
 
 ---
 
+## 2026-12-31 — Veilinghuis van WoW Forever op dieouwe.nl (1.22.0 tot 1.24.0)
+
+### Gedaan
+- Prijzen van twaalf veilinghuizen via de Blizzard-API, met categorieën, telefoonweergave, prijsverloop, koopjes en winst per beroep.
+- Proefknop in `/admin/` die laat zien welke gegevens Blizzard voor Forever geeft.
+- Besluit Ouwe: slayeralliance.com krijgt een eigen PHP-site met deze onderdelen; de WordPress-site vervalt.
+
+### Lessen
+- Een vraagprijs is geen verkoopprijs: zonder grens op grapprijzen bleek een groot deel van de "winsten" onzin.
+- Eén item dat bij Blizzard een fout geeft mag het ophalen van de rest niet tegenhouden.
+- Test rekenregels ook op een echte scan: daardoor vielen de recepten met een wachttijd op.
+
 ## 2026-12-22 — DieOuweUI 2.39.1 en 2.40.0 (rare-vensters, pet-XP-balk, eigen frames)
 
 ### Gedaan

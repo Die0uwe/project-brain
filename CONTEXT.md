@@ -1,5 +1,5 @@
 # DieOuwe Ecosysteem — Project Brain CONTEXT
-> **AI-sessie instructies** · Altijd als eerste lezen · Laatste update: 2026-12-22
+> **AI-sessie instructies** · Altijd als eerste lezen · Laatste update: 2026-12-31
 
 ---
 
@@ -21,7 +21,7 @@ Claude leest dit **vóór elke sessie** om context op te bouwen zonder herhaling
 | WowTracker (actuele addon, v3.5.5) | Lua (WoW Retail 12.0.5) | `Die0uwe/WowTracker` (+ `-i18n`, `-Themes`) | Actief |
 | DelveTracker (oudere addon-repo, 3.3.1-beta) | Lua (WoW Retail 12.0.5) | `Die0uwe/DelveTracker` | Verouderd, besluit open |
 | CurseBot | Python 3.11+ | `Die0uwe/cursebot` | Actief |
-| Slayer Alliance Plugin | PHP (WordPress) | `Die0uwe/Slayer-Suite` | Actief |
+| Slayer Alliance Plugin | PHP (WordPress) | `Die0uwe/Slayer-Suite` | Vervalt; eigen PHP-site komt ervoor in de plaats, zie `projects/slayeralliance-com.md` |
 | ScriptSpace CMS (0.25.0) | PHP 8.x, MySQL | `Die0uwe/scriptspace-cms` (privé) + `scriptspace-releases` | In ontwikkeling |
 | Blueprint CMS (1.28.0) | PHP 8.3, MariaDB | `Die0uwe/Blueprint-CMS` | Actief |
 | PanicRoom CMS (0.2.0) | Python, PowerShell, HTML | `Die0uwe/panicroom` (privé) | In ontwikkeling |
@@ -35,6 +35,7 @@ Claude leest dit **vóór elke sessie** om context op te bouwen zonder herhaling
 | Ik zoek... | Bestand |
 |---|---|
 | WoW Forever-client: wat werkt, wat niet | `docs/knowledge/wow-forever-client.md` |
+| Blizzard web-API voor Forever (veilinghuis, beroepen, guild) | `docs/api/blizzard-forever-web-api.md` |
 | Map/zone IDs, portalen, routing | `docs/knowledge/maps-and-zones.md` |
 | Quest IDs, NPC database, prey data | `docs/knowledge/prey-database.md` |
 | Spell IDs, aura's, affix data | `docs/knowledge/spells-and-auras.md` |
