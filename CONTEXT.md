@@ -49,7 +49,7 @@ Claude leest dit **vóór elke sessie** om context op te bouwen zonder herhaling
 | GitHub PAT aanmaken | `docs/tokens-and-keys/github-pat.md` |
 | CurseForge API key | `docs/tokens-and-keys/curseforge-api-key.md` |
 | Discord bot token | `docs/tokens-and-keys/discord-bot-token.md` |
-| Blizzard OAuth | `docs/tokens-and-keys/blizzard-oauth.md` |
+| Blizzard OAuth en [Developer Portal](https://community.developer.battle.net/) | `docs/tokens-and-keys/blizzard-oauth.md` |
 | Skill register (wie doet wat) | `docs/skills/skill-register.md` |
 | Alle projecten, relaties, status | `manifest/projects.yml` + `projects/<id>.md` |
 | SBWebUI, CoreBot, Fooocus, servers: actuele stand | `projects/sbwebui.md` |

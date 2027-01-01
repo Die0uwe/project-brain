@@ -87,4 +87,4 @@ Werkmap `D:\dieouweweb\site` (geen git; elke versie staat als zip in `D:\dieouwe
 
 ## Bronnen
 
-Blizzard API Terms of Use (gelezen 2026-12-31); Blizzard-forum en community-pagina's over de Forever-namespaces; eigen metingen op dieouwe.nl.
+Blizzard Developer Portal: https://community.developer.battle.net/ (officieel; geen hoofdstuk over Forever, gezien 2027-01-01); Blizzard API Terms of Use (gelezen 2026-12-31); Blizzard-forum en community-pagina's over de Forever-namespaces; eigen metingen op dieouwe.nl.
