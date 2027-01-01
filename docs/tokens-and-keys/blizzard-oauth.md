@@ -18,10 +18,34 @@
 
 ---
 
+## Blizzard Developer Portal (officiële bron)
+
+Gecontroleerd op 2027-01-01 · VERIFIED. `develop.battle.net` stuurt door naar https://community.developer.battle.net/
+
+| Wat | Adres |
+|---|---|
+| Startpagina | https://community.developer.battle.net/ |
+| Eigen clients beheren | https://community.developer.battle.net/access/clients |
+| Documentatie | https://community.developer.battle.net/documentation |
+| Gids: beginnen | https://community.developer.battle.net/documentation/guides/getting-started |
+| Gids: OAuth gebruiken | https://community.developer.battle.net/documentation/guides/using-oauth |
+| World of Warcraft | https://community.developer.battle.net/documentation/world-of-warcraft |
+| World of Warcraft Classic | https://community.developer.battle.net/documentation/world-of-warcraft-classic |
+| Battle.net (account) | https://community.developer.battle.net/documentation/battle-net |
+| Forum | https://us.forums.blizzard.com/en/blizzard/c/api-discussion |
+
+- WoW Forever heeft er geen eigen hoofdstuk: zie `docs/api/blizzard-forever-web-api.md`.
+- De site werkt alleen met JavaScript: open hem in een browser, een gewone paginalezer krijgt een lege pagina.
+- Een wijziging aan een client kan tot 10 minuten duren voor hij werkt.
+- Inloggen door spelers (authorization code): zet elk omleidingsadres op een eigen regel bij Redirect URLs. Het moet precies gelijk zijn, ook de schuine streep aan het eind.
+- Het veld Intended Use moet kloppen met wat de site doet. Werk het bij als er iets bij komt, zoals inloggen of characters.
+
+---
+
 ## Client Credentials aanmaken
 
 ```
-1. Ga naar develop.battle.net
+1. Ga naar https://community.developer.battle.net/access/clients
 2. Log in met je Battle.net account
 3. Klik "Create Client"
 4. Vul in:
@@ -29,7 +53,7 @@
    - Redirect URI: https://slayeralliance.com/callback (of localhost voor test)
    - Service URL: https://slayeralliance.com
 5. Sla op → kopieer Client ID en Client Secret
-   ⚠️ Client Secret is maar één keer zichtbaar!
+   ⚠️ Client Secret staat achter "Show Secret": nooit in een schermafdruk, chat of git zetten
 ```
 
 ---
@@ -98,7 +122,7 @@ if (!$token) {
 - ❌ Nooit in WordPress `wp-config.php` als hardcoded string
 - ✅ Opslaan via `cursebot-security` key_manager (Python)
 - ✅ Opslaan via `sa_get_core_settings()` encrypted options (WordPress)
-- ✅ Bij twijfel: revoke op develop.battle.net en nieuwe aanmaken
+- ✅ Bij twijfel: nieuw secret maken op https://community.developer.battle.net/access/clients
 
 <!-- ============================================================
      File    : docs/tokens-and-keys/blizzard-oauth.md
