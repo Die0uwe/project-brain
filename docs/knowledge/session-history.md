@@ -1,5 +1,19 @@
 # Sessie History — DieOuwe Ecosysteem
-> Beslissingen, lessen en project state per sessie · Laatste update: 2026-12-22
+> Beslissingen, lessen en project state per sessie · Laatste update: 2027-01-02
+
+---
+
+## 2027-01-02 — Datasheet van de Forever-addons, codecontrole en uploads
+
+### Gedaan
+- DieOuweDB 2027.01.02, NodeHound 0.18.1 en DieOuweUI 2.45.0 op CurseForge gezet.
+- Datasheet met de hele API van de drie addons (`docs/api/dieouwe-addons-api.md`), met een test die hem met de code vergelijkt en de voorbeelden uitvoert.
+- Verouderde pagina's bijgewerkt: slayeralliance.com draait op een nieuwe WordPress met eigen plugin.
+
+### Lessen
+- Controleer bij functies met meer uitkomsten álle waarden, niet alleen de eerste: zo bleef een fout in de questpijl weken onopgemerkt.
+- Een lege lijst van het spel betekent niet dat er niets is.
+- Tests die van een Windows-map lezen zijn traag in Docker: kopieer de bestanden eerst de container in.
 
 ---
 
@@ -8,7 +22,7 @@
 ### Gedaan
 - Prijzen van twaalf veilinghuizen via de Blizzard-API, met categorieën, telefoonweergave, prijsverloop, koopjes en winst per beroep.
 - Proefknop in `/admin/` die laat zien welke gegevens Blizzard voor Forever geeft.
-- Besluit Ouwe: slayeralliance.com krijgt een eigen PHP-site met deze onderdelen; de WordPress-site vervalt.
+- Besluit Ouwe: slayeralliance.com krijgt deze onderdelen. Later die dag bijgesteld: in een nieuwe WordPress met eigen plugin, want de hosting kan alleen WordPress draaien.
 
 ### Lessen
 - Een vraagprijs is geen verkoopprijs: zonder grens op grapprijzen bleek een groot deel van de "winsten" onzin.

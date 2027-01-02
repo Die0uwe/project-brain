@@ -1,27 +1,29 @@
 ---
 id: slayeralliance-com
 type: site
-bijgewerkt: 2026-12-31
+bijgewerkt: 2027-01-02
 ---
 # slayeralliance.com
 
-## Doel
-Website van de Slayer Alliance (WoW-gilde en Discord-community, Discord-invite staat in de README-footers van de brain). Draait op WordPress met de [slayer-suite](slayer-suite.md)-plugin.
+## Wat het is
+Website van de Slayer Alliance (WoW-gilde en Discord-community). Nieuwe WordPress met een eigen plugin **slayer-portal 0.18.1** en eigen thema **slayer-alliance 0.9.2**, live. De oude Slayer Alliance Master Suite is vervangen. Het plan van 2026-12-31 voor een site zonder WordPress is dezelfde dag vervallen: de hosting kan alleen WordPress draaien.
 
-## Bekend
-- WordPress + Blizzard EU API (zie slayer-suite).
-- De brain-viewer noemt het als optie voor hosting (web/README.md, "Optie B: PHP op slayeralliance.com").
+## Onderdelen
+- Tabs Retail, Forever en Classic (plaatshouder). Engels is de standaard, zeven talen.
+- Forever: leden en characterpagina's, recepten, achievements, statistieken, veilinghuis met winst per beroep, kaart, kampvuur, levelgids, rares, NPC's.
+- Agenda als maand. Events maken op de site, CoreBot zet ze in Discord; een kopieerregel brengt ze in het spel (`[DOUI Event]`, zie `docs/api/dieouwe-addons-api.md`).
+- Nieuws met eigen editor, nieuwsbalk en doorplaatsen naar Discord; Twitch met live-bolletje.
+- Inloggen met Battle.net, Discord, Google en Twitch, gekoppeld aan één account.
+- Beheer: blokken slepen, menu's, bloktitels, koppelingen, Discord, Twitch, inloggen.
+- Wie er in de spraakkanalen zit komt van CoreBot (https://www.corebot.info), plugin event 1.6.0. Discord heeft geen bruikbare widget meer: niet opnieuw voorstellen.
 
-## Besluit en plan (Ouwe, 2026-12-31)
-De WordPress-site vervalt. Op dit domein komt een eigen PHP-site met alles wat nu op [dieouwe.nl](dieouwe-nl.md) met de Blizzard-API gebeurt. Nog niet begonnen; dit is de volgorde die is voorgesteld:
-1. Kale site met `/admin/`, talen en opmaak uit dieouwe.nl, in de kleuren van Slayer Alliance.
-2. Veilinghuis: prijzen, prijsverloop, koopjes en winst per beroep. Bouwtekening: `docs/api/blizzard-forever-web-api.md`.
-3. Guildpagina en characterpagina, alleen als de knop **Test de API** laat zien dat Blizzard die gegevens voor Forever geeft.
-4. Privacyverklaring en verwijderen op verzoek, voordat er spelergegevens op staan.
-5. Oude site: eerst een back-up, daarna overzetten en de oude adressen doorsturen.
-
-Nodig van Ouwe: een nieuwe Blizzard-client voor dit domein, en de keuze waar de site komt te draaien.
+## Techniek
+- Werkmap `D:\dieouweweb\wordpress` (geen git). `python maak.py` bouwt de zips en neemt de rekencode van het veilinghuis over uit de werkmap van [dieouwe.nl](dieouwe-nl.md): daar aanpassen, niet in de plugin.
+- PHP 8.1. Getest in een wegwerp-WordPress in Docker. De host bewaart pagina's voor bezoekers; de plugin zet zelf kortere tijden.
+- Blizzard-gegevens: `docs/api/blizzard-forever-web-api.md`. Hooguit 30 dagen bewaren; privacypagina staat er.
+- Kaart- en NPC-gegevens komen elk uur van dieouwe.nl.
 
 ## Openstaande punten
-- Verhuizen het veilinghuis en de rest van dieouwe.nl helemaal, of blijven ze op beide sites? Nog niet besloten.
-- Hosting, WordPress-/PHP-versie, thema en actieve plugins naast de suite: onbekend/te verifiëren.
+- PHP 8.1 naar een nieuwere versie: eerst lokaal testen.
+- Retail Horde: servernaam van de guild is nog onbekend.
+- Na 11 januari 2027 de lijst met wereldevents bijwerken uit de spelkalender.

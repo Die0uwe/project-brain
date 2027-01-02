@@ -87,15 +87,15 @@ projects:
     type: "repo"
     name: "Slayer Alliance Master Suite"
     url: "https://github.com/Die0uwe/Slayer-Suite"
-    status: "actief-volgens-brain"
+    status: "vervangen"
     stack: "PHP 8.x, WordPress, Blizzard EU API"
-    description: "WordPress-plugin voor slayeralliance.com (armory, roster, recruitment, Discord)."
+    description: "Oude WordPress-plugin voor slayeralliance.com, sinds 2026-12-31 vervangen door slayer-portal."
     version: "26.1.0 (Sprint 1 security hardening, 2026-06-04)"
     depends_on: []
-    deploys_to: ["slayeralliance-com"]
+    deploys_to: []
     documents: []
     docs: ["projects/slayer-suite.md", "docs/tokens-and-keys/blizzard-oauth.md"]
-    last_checked: "2026-10-03"
+    last_checked: "2027-01-02"
     owner_skill: "wp-sa-suite"
     verified: "deels"
 
@@ -103,17 +103,17 @@ projects:
     type: "site"
     name: "slayeralliance.com"
     url: "https://slayeralliance.com"
-    status: "wordt-vervangen"
-    stack: "WordPress"
-    description: "Website van de Slayer Alliance community. WordPress vervalt; er komt een eigen PHP-site met de Blizzard-API voor WoW Forever."
-    version: "onbekend"
-    depends_on: ["slayer-suite"]
+    status: "actief"
+    stack: "WordPress, PHP 8.1, eigen plugin slayer-portal en thema slayer-alliance"
+    description: "Website van de Slayer Alliance community met leden, veilinghuis, kaart, agenda, nieuws en Twitch voor WoW Forever en Retail."
+    version: "slayer-portal 0.18.1, thema 0.9.2 (live 2027-01-01)"
+    depends_on: ["dieouwe-nl"]
     deploys_to: []
     documents: []
     docs: ["projects/slayeralliance-com.md", "docs/api/blizzard-forever-web-api.md"]
-    last_checked: "2026-12-31"
+    last_checked: "2027-01-02"
     owner_skill: "wp-sa-suite"
-    verified: "deels"
+    verified: "ja"
 
   - id: "dieouwe-nl"
     type: "site"
@@ -122,12 +122,12 @@ projects:
     status: "actief"
     stack: "PHP 8.x, MariaDB, zonder framework"
     description: "Persoonlijke site van Ouwe met de WoW Forever-pagina's: kaart, NPC's, rares, levelgids en veilinghuis."
-    version: "1.23.0 (live 2026-12-31)"
+    version: "1.28.0 (live 2027-01-01)"
     depends_on: []
     deploys_to: []
     documents: []
-    docs: ["projects/dieouwe-nl.md", "docs/api/blizzard-forever-web-api.md"]
-    last_checked: "2026-12-31"
+    docs: ["projects/dieouwe-nl.md", "docs/api/blizzard-forever-web-api.md", "docs/api/dieouwe-addons-api.md"]
+    last_checked: "2027-01-02"
     owner_skill: "onbekend"
     verified: "ja"
 
@@ -245,17 +245,17 @@ projects:
 
   - id: "wow-forever-addons"
     type: "addon"
-    name: "DieOuweUI en NodeHound (WoW Forever)"
+    name: "DieOuweUI, NodeHound en DieOuweDB (WoW Forever)"
     url: "https://www.curseforge.com/wow/addons/dieouweui"
     status: "actief"
-    stack: "Lua, WoW Forever 1.60.1 (interface 16001); Python-hulpmiddelen; PHP-kaart op dieouwe.nl"
-    description: "Eigen interface DieOuweUI en verzamel-addon NodeHound voor WoW Forever, beide op CurseForge; koppelingen met CoreBot (wowitem, twitchbrug)."
-    version: "DieOuweUI 2.23.0 (CurseForge), 2.24.1 klaar; NodeHound 0.7.0"
+    stack: "Lua, WoW Forever 1.60.x (interface 16001 en 16002); Python-hulpmiddelen; PHP-kaart op dieouwe.nl"
+    description: "Eigen interface DieOuweUI, verzamel-addon NodeHound en gegevens van spelers in DieOuweDB voor WoW Forever, alle drie op CurseForge, met eigen API; koppelingen met CoreBot (wowitem, twitchbrug)."
+    version: "DieOuweUI 2.45.0; NodeHound 0.18.1 (API 21); DieOuweDB 2027.01.02"
     depends_on: []
     deploys_to: ["extern:curseforge", "extern:dieouwe.nl"]
     documents: []
-    docs: ["projects/wow-forever-addons.md", "docs/knowledge/session-history.md"]
-    last_checked: "2026-11-15"
+    docs: ["projects/wow-forever-addons.md", "docs/api/dieouwe-addons-api.md", "docs/knowledge/wow-forever-client.md", "docs/knowledge/session-history.md"]
+    last_checked: "2027-01-02"
     owner_skill: "wow-addon-architect"
     verified: "ja"
 

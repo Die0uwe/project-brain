@@ -1,5 +1,5 @@
 # DieOuwe Ecosysteem — Project Brain CONTEXT
-> **AI-sessie instructies** · Altijd als eerste lezen · Laatste update: 2026-12-31
+> **AI-sessie instructies** · Altijd als eerste lezen · Laatste update: 2027-01-02
 
 ---
 
@@ -17,11 +17,13 @@ Claude leest dit **vóór elke sessie** om context op te bouwen zonder herhaling
 | SBWebUI (CMS met AI-chat, beeld, muziek) | PHP 8, MySQL (live); Next.js alleen als plan | `Die0uwe/SBwebui` | Actief, live |
 | CoreBot (Discord-bot met plugins) + corebot.info | Python; PHP | `Die0uwe/SBwebui` (`tools/discord-bot`, `corebot/`) | Actief, live |
 | Beeldserver (Fooocus, Flux), muziekserver (ACE-Step), Controlepaneel | Python, op de pc | `Die0uwe/SBwebui` (`tools/`) | Actief |
-| DieOuweUI (2.39.0 live, 2.40.0 in test), NodeHound (0.16.0) en DieOuweDB | Lua (WoW Forever 1.60.x) | `Die0uwe/foreverAddons`; zie `projects/wow-forever-addons.md` | Actief, op CurseForge |
+| DieOuweUI (2.45.0), NodeHound (0.18.1) en DieOuweDB (2027.01.02) | Lua (WoW Forever 1.60.x) | `Die0uwe/foreverAddons`; zie `projects/wow-forever-addons.md` | Actief, op CurseForge |
 | WowTracker (actuele addon, v3.5.5) | Lua (WoW Retail 12.0.5) | `Die0uwe/WowTracker` (+ `-i18n`, `-Themes`) | Actief |
 | DelveTracker (oudere addon-repo, 3.3.1-beta) | Lua (WoW Retail 12.0.5) | `Die0uwe/DelveTracker` | Verouderd, besluit open |
 | CurseBot | Python 3.11+ | `Die0uwe/cursebot` | Actief |
-| Slayer Alliance Plugin | PHP (WordPress) | `Die0uwe/Slayer-Suite` | Vervalt; eigen PHP-site komt ervoor in de plaats, zie `projects/slayeralliance-com.md` |
+| slayeralliance.com (plugin slayer-portal 0.18.1, thema 0.9.2) | PHP 8.1 (WordPress) | geen repo; werkmap `D:\dieouweweb\wordpress` | Actief, live; zie `projects/slayeralliance-com.md` |
+| dieouwe.nl (1.28.0) | PHP 8.x, MariaDB | geen repo; werkmap `D:\dieouweweb\site` | Actief, live; zie `projects/dieouwe-nl.md` |
+| Slayer Alliance Master Suite (oude plugin) | PHP (WordPress) | `Die0uwe/Slayer-Suite` | Vervangen door slayer-portal |
 | ScriptSpace CMS (0.25.0) | PHP 8.x, MySQL | `Die0uwe/scriptspace-cms` (privé) + `scriptspace-releases` | In ontwikkeling |
 | Blueprint CMS (1.28.0) | PHP 8.3, MariaDB | `Die0uwe/Blueprint-CMS` | Actief |
 | PanicRoom CMS (0.2.0) | Python, PowerShell, HTML | `Die0uwe/panicroom` (privé) | In ontwikkeling |
@@ -35,6 +37,7 @@ Claude leest dit **vóór elke sessie** om context op te bouwen zonder herhaling
 | Ik zoek... | Bestand |
 |---|---|
 | WoW Forever-client: wat werkt, wat niet | `docs/knowledge/wow-forever-client.md` |
+| **Onze Forever-addons: gebruik, API, tekstformaten, voorbeelden** | `docs/api/dieouwe-addons-api.md` |
 | Blizzard web-API voor Forever (veilinghuis, beroepen, guild) | `docs/api/blizzard-forever-web-api.md` |
 | Map/zone IDs, portalen, routing | `docs/knowledge/maps-and-zones.md` |
 | Quest IDs, NPC database, prey data | `docs/knowledge/prey-database.md` |
@@ -57,7 +60,9 @@ Claude leest dit **vóór elke sessie** om context op te bouwen zonder herhaling
 
 ---
 
-## Kritieke Constanten (ALTIJD geldig)
+## Kritieke Constanten (WoW Retail)
+
+Voor WoW Forever gelden andere waarden: interface 16001 en 16002, zie `docs/knowledge/wow-forever-client.md`.
 
 ```
 WoW Target:        Retail 12.0.5.67314 (Midnight)

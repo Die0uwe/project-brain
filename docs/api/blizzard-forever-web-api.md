@@ -1,7 +1,7 @@
 # Blizzard web-API voor WoW Forever: veilinghuis, prijsverloop en beroepen
-> Regio EU · Laatste update: 2026-12-31 · Labels: VERIFIED (zelf gezien op dieouwe.nl), PROBABLE (bron uit de community), UNVERIFIED (nog testen)
+> Regio EU · Laatste update: 2027-01-02 · Labels: VERIFIED (zelf gezien op dieouwe.nl), PROBABLE (bron uit de community), UNVERIFIED (nog testen)
 
-Dit is de bouwtekening van `/veiling/` op dieouwe.nl, bedoeld om opnieuw te gebruiken op [slayeralliance.com](../../projects/slayeralliance-com.md). Forever staat niet in de officiële documentatie van Blizzard; wat hier VERIFIED heet, draait op de site.
+Dit is de bouwtekening van `/veiling/` op dieouwe.nl, ook in gebruik op [slayeralliance.com](../../projects/slayeralliance-com.md). Forever staat niet in de officiële documentatie van Blizzard; wat hier VERIFIED heet, draait op de site.
 
 ## Toegang
 
@@ -18,13 +18,15 @@ Dit is de bouwtekening van `/veiling/` op dieouwe.nl, bedoeld om opnieuw te gebr
 | Handelswaar van een huis | idem + `/commodities` | `dynamic-forever-eu` | VERIFIED |
 | Item: naam, soort, kwaliteit | `/data/wow/item/{id}` | `static-forever-eu`, dan `static-classic1x-eu`, dan `static-eu` | VERIFIED |
 | Servers | `/data/wow/ruleset/index` | `dynamic-forever-eu` | PROBABLE |
-| Plaatje van een item | `/data/wow/media/item/{id}` | `static-forever-eu` | PROBABLE |
-| Beroepen en recepten | `/data/wow/profession/index` | `static-forever-eu` | PROBABLE |
-| Guild, leden | `/data/wow/guild/{naam}`, `/roster` | `profile-forever-eu` | UNVERIFIED |
-| Character | `/profile/wow/character/{voornaam}-{achternaam}` + `/equipment`, `/professions`, `/character-media` e.a. | `profile-forever-eu` | UNVERIFIED |
+| Plaatje van een item | `/data/wow/media/item/{id}` | `static-forever-eu` | VERIFIED |
+| Beroepen | `/data/wow/profession/index` | `static-forever-eu` | VERIFIED |
+| Guild, leden | `/data/wow/guild/{naam}`, `/roster` | `profile-forever-eu` | VERIFIED |
+| Guild: prestaties en activiteit | `/achievements`, `/activity` | `profile-forever-eu` | VERIFIED, maar leeg |
+| Character | `/profile/wow/character/{voornaam}-{achternaam}` + `/equipment`, `/professions`, `/character-media`, prestaties, reputatie, quests, PvP | `profile-forever-eu` | VERIFIED |
+| Eigen characters na inloggen | `/profile/user/wow` | `profile-forever-eu` | VERIFIED |
 
 - Forever heeft geen realms in het adres. Items vanaf 200000 zijn van Forever zelf: vraag die nooit in een andere namespace, daar is het een ander item.
-- Characters zouden pas vanaf level 10 en na uitloggen verschijnen. Bronnen spreken elkaar tegen over guild en character; de knop **Test de API** in `/admin/` geeft uitsluitsel.
+- Characters verschijnen vanaf level 10 (gezien op slayeralliance.com, 2026-12-31). Forever geeft geen achievementpunten en geen itemlevel.
 - Volgens de community bestaan niet (404): realm-index, WoW-token, PvP-seizoenen en ranglijsten.
 
 ## Huisnummers

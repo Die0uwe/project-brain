@@ -2,7 +2,7 @@
 
 > Centrale kennisbank van Ouwe (Die0uwe): repos, sites, WoW-addons (Retail 12.0.5 Midnight), tools en AI's.
 > Lees eerst manifest/projects.yml, dan projects/<id>.md, en pas daarna de bron-repo. Geen geheimen in deze repo.
-> Laatste manifestcontrole: 2026-12-31. Regels met 'onbekend' zijn niet geverifieerd.
+> Laatste manifestcontrole: 2027-01-02. Regels met 'onbekend' zijn niet geverifieerd.
 
 ## Startpunten
 - [CONTEXT.md](CONTEXT.md): sessie-instructies en kritieke constanten
@@ -16,8 +16,8 @@
 - [scriptspace.nl](projects/scriptspace-nl.md) [site, live]: Persoonlijke website van Ouwe, live uitrol van ScriptSpace CMS.
 - [Blueprint CMS](projects/blueprint-cms.md) [repo, actief]: Modulair community-CMS voor gaming en gilden met 11 modules.
 - [Blueprint CMS module ai-studio](projects/blueprint-cms-ai-studio.md) [tool, in-review]: Module ai-studio: chat met AI-providers en eigen editor met diff-voorstel (PR #1, branch feature/ai-studio).
-- [Slayer Alliance Master Suite](projects/slayer-suite.md) [repo, actief-volgens-brain]: WordPress-plugin voor slayeralliance.com (armory, roster, recruitment, Discord).
-- [slayeralliance.com](projects/slayeralliance-com.md) [site, wordt-vervangen]: Website van de Slayer Alliance community. WordPress vervalt; er komt een eigen PHP-site met de Blizzard-API voor WoW Forever.
+- [Slayer Alliance Master Suite](projects/slayer-suite.md) [repo, vervangen]: Oude WordPress-plugin voor slayeralliance.com, sinds 2026-12-31 vervangen door slayer-portal.
+- [slayeralliance.com](projects/slayeralliance-com.md) [site, actief]: Website van de Slayer Alliance community met leden, veilinghuis, kaart, agenda, nieuws en Twitch voor WoW Forever en Retail.
 - [dieouwe.nl](projects/dieouwe-nl.md) [site, actief]: Persoonlijke site van Ouwe met de WoW Forever-pagina's: kaart, NPC's, rares, levelgids en veilinghuis.
 - [DelveTracker Suite (WowTracker)](projects/delvetracker.md) [addon, actief-volgens-brain]: Oudere addon-repo met DT_-plugins (kompas-HUD, cloth/warband, lockouts, currencies); de actuele v3.5.5 staat in de repo WowTracker.
 - [CurseBot (Slayer Alliance Edition)](projects/cursebot.md) [tool, actief-volgens-brain]: Discord-bot en desktoptool voor CurseForge-addonbeheer.
@@ -26,7 +26,7 @@
 - [DieOuwe skill-ecosysteem](projects/dieouwe-skills.md) [ai, actief-volgens-brain]: Orkestrator en 30+ skills voor techniek, design, kennisbank en platform.
 - [PanicRoom CMS](projects/panicroom.md) [repo, in-ontwikkeling]: Windows-hardwarescan (JSON) met dashboard voor overzicht, prestaties en updateadvies; geen automatische installaties (privé repo).
 - [scriptspace-releases](projects/scriptspace-releases.md) [repo, actief]: Publiek releasekanaal voor de updater van ScriptSpace CMS.
-- [DieOuweUI en NodeHound (WoW Forever)](projects/wow-forever-addons.md) [addon, actief]: Eigen interface DieOuweUI en verzamel-addon NodeHound voor WoW Forever, beide op CurseForge; koppelingen met CoreBot (wowitem, twitchbrug).
+- [DieOuweUI, NodeHound en DieOuweDB (WoW Forever)](projects/wow-forever-addons.md) [addon, actief]: Eigen interface DieOuweUI, verzamel-addon NodeHound en gegevens van spelers in DieOuweDB voor WoW Forever, alle drie op CurseForge, met eigen API; koppelingen met CoreBot (wowitem, twitchbrug).
 - [WowTracker (Slayer Alliance Edition)](projects/wowtracker.md) [addon, actief-volgens-brain]: Actuele multi-plugin warband-tracker met 11 thema's en 5 talen; opvolger van de DelveTracker-repo.
 - [SBWebUI](projects/sbwebui.md) [repo, in-ontwikkeling]: Eigen Nederlands CMS met geïntegreerde AI-chat, Beeldmaker, Muziekmaker, Kaartenmaker, hitlijst en Corebot Radio; Strato-beta draait, hoofdlijn is nog ontwerp.
 
@@ -36,4 +36,4 @@
 - [docs/tokens-and-keys/](docs/tokens-and-keys/): HOE je tokens aanmaakt, nooit waarden
 - [docs/skills/skill-register.md](docs/skills/skill-register.md): wie beheert wat
 
-Totaal: 18 projecten, 316 chunks.
+Totaal: 18 projecten, 336 chunks.
