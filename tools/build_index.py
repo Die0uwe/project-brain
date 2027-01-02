@@ -276,14 +276,14 @@ def validate_manifest(entries: list[dict], rep: Report) -> None:
                     continue
                 if ref not in ids:
                     rep.error(f"manifest {e.get('id')}: {f} verwijst naar onbekend id: {ref} (gebruik 'extern:naam' voor buiten het manifest)")
-    for card in sorted((ROOT / "projects").glob("*.md")):
+    for card in sorted((ROOT / "projects").glob("*.md"), key=lambda p: p.as_posix()):
         if card.stem not in ids:
             rep.error(f"projects/{card.name}: staat niet in het manifest")
 
 
 def doc_files() -> list[Path]:
     files = [ROOT / "CONTEXT.md"]
-    files += sorted((ROOT / "docs").rglob("*.md"))
+    files += sorted((ROOT / "docs").rglob("*.md"), key=lambda p: p.as_posix())
     return [f for f in files if f.is_file()]
 
 
@@ -328,7 +328,7 @@ def build(rep: Report) -> tuple[list[dict], list[dict]]:
             "manifest/projects.yml", g("last_checked"), "manifest")
 
     # 2. projectkaarten
-    for card in sorted((ROOT / "projects").glob("*.md")):
+    for card in sorted((ROOT / "projects").glob("*.md"), key=lambda p: p.as_posix()):
         raw = card.read_text(encoding="utf-8")
         rel = card.relative_to(ROOT).as_posix()
         scan_secrets(rel, raw, rep)
